@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Data & Models
+*.csv
+*.xlsx
+*.parquet
+*.h5
+*.pkl
+*.joblib
+data/
+dataset/
+
+# OS
+.DS_Store
+Thumbs.db
